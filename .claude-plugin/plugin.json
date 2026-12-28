@@ -1,0 +1,11 @@
+{
+  "name": "understanding-map",
+  "displayName": "Understanding Map",
+  "version": "1.0.0",
+  "description": "Keeps a written map of your project's core claims, how they depend on each other and what isn't known yet, so Claude catches its own contradictions before you do.",
+  "author": { "name": "Serj Hunt", "url": "https://github.com/Serj-Sxhx" },
+  "homepage": "https://github.com/Serj-Sxhx/understanding-map",
+  "repository": "https://github.com/Serj-Sxhx/understanding-map",
+  "license": "MIT",
+  "keywords": ["consistency", "reasoning", "assumptions", "long-running-agents", "lygometry"]
+}
