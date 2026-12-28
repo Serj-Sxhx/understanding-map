@@ -3,6 +3,7 @@
   "description": "Claude plugins by Serj Hunt",
   "owner": { "name": "Serj Hunt", "url": "https://github.com/Serj-Sxhx" },
   "plugins": [
-    { "name": "understanding-map", "source": "./" }
-  ]
+    { "name": "lygometry-map", "source": "./" }
+  ],
+  "renames": { "understanding-map": "lygometry-map" }
 }

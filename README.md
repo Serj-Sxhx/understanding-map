@@ -1,10 +1,12 @@
-# Understanding Map
+# Lygometry Map
 
 A Claude plugin that helps Claude catch its own contradictions on long work.
 
+**Lygometry** means measuring what you know you don't know. Amin Toufani coined the term. Here it means writing down what a project rests on and what nobody has established yet, so Claude doesn't build on a guess without saying so.
+
 On a long project, each piece Claude writes can look right while the whole stops agreeing with itself. The pricing page says customers can cancel at any time, and three screens later the checkout only sells annual contracts. Usually you're the one who notices.
 
-This plugin has Claude keep a map of the work in one Markdown file, `understanding-map.md`. The map holds:
+This plugin has Claude keep a map of the work in one Markdown file, `lygometry-map.md`. The map holds:
 
 - **Claims:** the statements everything else rests on, each marked as sourced, designed, assumed or unknown
 - **Connections:** which claims justify, require or contradict each other
@@ -18,7 +20,7 @@ Claude reads the map before it starts, checks its work against it as it goes, fi
 
 1. Open [Plugins](https://claude.ai/customize/plugins).
 2. Select **Add**, then **Add marketplace**, and enter `Serj-Sxhx/understanding-map`.
-3. Add **Understanding Map** from the list.
+3. Add **Lygometry Map** from the list.
 
 On Team and Enterprise plans, an Owner decides whether members can add their own plugins.
 
@@ -26,20 +28,22 @@ On Team and Enterprise plans, an Owner decides whether members can add their own
 
 ```bash
 claude plugin marketplace add Serj-Sxhx/understanding-map
-claude plugin install understanding-map@serj-sxhx
+claude plugin install lygometry-map@serj-sxhx
 ```
+
+The plugin was first published as `understanding-map`, and the repository keeps that address.
 
 ## Use
 
 Ask for it when you start something long:
 
-> Build an understanding map for this project, then keep checking your work against it.
+> Build a lygometry map for this project, then keep checking your work against it.
 
-In Claude Code you can also run `/understanding-map:understanding-map`.
+In Claude Code you can also run `/lygometry-map:lygometry-map`.
 
 Claude may also start it without being asked when the work fits. To make sure it runs every time, add this line to your project's instructions, or to `CLAUDE.md` in Claude Code:
 
-> Use the understanding-map skill at the start of work and check against the map before delivering.
+> Use the lygometry-map skill at the start of work and check against the map before delivering.
 
 ## Where the map is kept
 
@@ -61,6 +65,6 @@ The plugin is instructions only. It runs no code, connects to no services and co
 
 ## Credit
 
-By Serj Hunt. The treatment of unknowns draws on lygometry, Amin Toufani's term for measuring what you know you don't know. Serj has [written about it here](https://ruliad.substack.com/p/lygometry-how-measuring-what-you).
+By Serj Hunt. The treatment of unknowns draws on lygometry, a term coined by Amin Toufani. Serj has [written about it here](https://ruliad.substack.com/p/lygometry-how-measuring-what-you).
 
 [MIT license](LICENSE)

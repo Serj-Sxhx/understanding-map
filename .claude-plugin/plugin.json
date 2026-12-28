@@ -1,8 +1,8 @@
 {
-  "name": "understanding-map",
-  "displayName": "Understanding Map",
-  "version": "1.0.0",
-  "description": "Keeps a written map of your project's core claims, how they depend on each other and what isn't known yet, so Claude catches its own contradictions before you do.",
+  "name": "lygometry-map",
+  "displayName": "Lygometry Map",
+  "version": "1.1.0",
+  "description": "Lygometry means measuring what you know you don't know. This plugin keeps a written map of your project's core claims, how they depend on each other and what isn't known yet, so Claude catches its own contradictions before you do.",
   "author": { "name": "Serj Hunt", "url": "https://github.com/Serj-Sxhx" },
   "homepage": "https://github.com/Serj-Sxhx/understanding-map",
   "repository": "https://github.com/Serj-Sxhx/understanding-map",

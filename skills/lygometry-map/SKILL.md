@@ -1,9 +1,9 @@
 ---
-name: understanding-map
-description: Keep a written map of a project's core claims, how they depend on each other and what isn't known yet, and check work against it so contradictions surface before the user finds them. Use at the start of long or multi-session work on an argument, design, plan, spec or body of copy, before delivering it, and when the user asks for an understanding map, a claim map, a consistency check, or what the work is assuming.
+name: lygometry-map
+description: Keep a written map of a project's core claims, how they depend on each other and what isn't known yet, and check work against it so contradictions surface before the user finds them. Use at the start of long or multi-session work on an argument, design, plan, spec or body of copy, before delivering it, and when the user asks for a lygometry map, an understanding map, a claim map, a consistency check, or what the work is assuming.
 ---
 
-# Understanding map
+# Lygometry map
 
 Use this whenever the work builds an argument, a design, a plan or a body of copy that has to stay consistent with itself over a long run or many sessions. Skip it for one-off questions and small edits.
 
@@ -19,11 +19,11 @@ So the standard is not "does this read well." It is: does this follow from what 
 
 ## What a map is
 
-The map is one Markdown file called `understanding-map.md`. One map per project.
+The map is one Markdown file called `lygometry-map.md`. One map per project.
 
 ### Where to keep it
 
-Look for an existing map before you make one, and keep using it wherever it is. If there isn't one, use the first of these that applies:
+Look for an existing map before you make one, and keep using it wherever it is. Older maps may be called `understanding-map.md`. If there isn't one, use the first of these that applies:
 
 1. **Where the user or the project's instructions say.**
 2. **The project folder**, when you can write files there: the repository root in Claude Code, or the folder the user connected in Cowork. The map may name things the user wouldn't publish, so don't commit it without asking.
@@ -74,7 +74,7 @@ An unknown that nothing depends on is noise. Cut it. An unknown that blocks thre
 Copy this shape. The rows are an example; replace them.
 
 ```markdown
-# Understanding map
+# Lygometry map
 
 Status: S sourced (read, with link), D designed (our choice), A assumed, ? not worked out yet
 
